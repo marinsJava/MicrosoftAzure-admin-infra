@@ -9,7 +9,7 @@
 
 O trabalho completo — com evidências de execução (capturas do Portal, PowerShell e Azure CLI) e análises teóricas fundamentadas na documentação Microsoft Learn — está disponível em PDF neste repositório:
 
-📄 **[Administração e Infraestrutura De Nuvem Com Microsoft Azure.pdf](./Administração e Infraestrutura De Nuvem Com Microsoft Azure.pdf)**
+📄 **[Administração e Infraestrutura De Nuvem Com Microsoft Azure.pdf](./AdministraçãoeInfraestruturaDeNuvemComMicrosoftAzure.pdf)**
 
 ---
 
