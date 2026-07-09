@@ -90,7 +90,7 @@ Os laboratórios executados integram o material oficial de preparação Microsof
 ```
 .
 ├── README.md                        →  este documento
-└── JoaoVitorMarinsCorrea.pdf        →  trabalho completo com evidências e análises
+└── Administracao-Infraestrutura-Nuvem-Azure.pdf        →  trabalho completo com evidências e análises
 ```
 
 > 💡 O PDF contém todas as capturas de tela dos laboratórios executados no ambiente Azure, além das respostas teóricas com referências à documentação Microsoft Learn.
